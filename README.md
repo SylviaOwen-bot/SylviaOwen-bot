@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm here ☕
 
-<!--
-**SylviaOwen-bot/SylviaOwen-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **SylviaOwen-bot**, a builder of things.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🐛 Bug hunter by night
+- 🔭 Currently working on personal side projects
+- 🎨 Code is poetry
+
+## Tech
+
+`Ansible` `WebSocket` `Java` `C#`
+
+---
+
+_Vim user._
